@@ -41,16 +41,12 @@ Computer Science Engineering student specializing in AI/ML, passionate about bui
 
 ### 🛠️ Engineering Tech Stack
 
-```text
-┌─────────────────┬────────────────────────────────────────────────────────────┐
-│ Category        │ Technologies & Tools                                       │
-├─────────────────┼────────────────────────────────────────────────────────────┤
-│ Languages       │ Python, Java, C, JavaScript, SQL                           │
-│ Machine Learning│ PyTorch, TensorFlow, YOLO (Object Detection), Scikit-Learn │
-│ Web & Tools     │ React.js, Vite, Streamlit, Git, GitHub, VS Code, Excel     │
-│ Core CS         │ Data Structures & Algorithms, OOP, Database Fundamentals   │
-└─────────────────┴────────────────────────────────────────────────────────────┘
-```
+| Category | Technologies & Tools |
+| :--- | :--- |
+| **Languages** | Python, Java, C, JavaScript, SQL |
+| **Machine Learning** | PyTorch, TensorFlow, YOLO (Object Detection), Scikit-Learn |
+| **Web & Tools** | React.js, Vite, Streamlit, Git, GitHub, VS Code, Excel |
+| **Core CS** | Data Structures & Algorithms, OOP, Database Fundamentals |
 
 <p align="left">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="36" height="36"/>&nbsp;&nbsp;
